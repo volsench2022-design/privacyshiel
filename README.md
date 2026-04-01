@@ -16,7 +16,8 @@
 
 ## Screenshots
 
-![Privacy Shield Screenshot](screenshot.png)  
+<img width="501" height="293" alt="Screenshot 2026-04-01 165729" src="https://github.com/user-attachments/assets/ed284dca-ba40-49db-bf24-a9f093fca0a6" />
+
 *Example of the Privacy Shield overlay with blur applied.*
 
 ---
